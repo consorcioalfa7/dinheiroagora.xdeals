@@ -1,0 +1,13 @@
+# Robots.txt for DINHEIRO AGORA
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://dinheiroagora.xdeals.online/sitemap.xml
+
+# Crawl-delay
+Crawl-delay: 1
+
+# Disallow admin/private areas
+Disallow: /api/
+Disallow: /_next/
